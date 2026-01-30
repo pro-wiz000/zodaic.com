@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZOMAL - Gallery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="tooplate-winter-gallery.css">
+<!--
+
+Tooplate 2151 Winter Gallery
+
+https://www.tooplate.com/view/2151-winter-gallery
+
+Free HTML CSS Template
+
+-->
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M12 2v20M2 12h20M6 6l12 12M6 18L18 6"/>
+                    <circle cx="12" cy="12" r="2"/>
+                    <circle cx="12" cy="2" r="1.5"/>
+                    <circle cx="12" cy="22" r="1.5"/>
+                    <circle cx="2" cy="12" r="1.5"/>
+                    <circle cx="22" cy="12" r="1.5"/>
+                    <circle cx="6" cy="6" r="1.5"/>
+                    <circle cx="18" cy="18" r="1.5"/>
+                    <circle cx="6" cy="18" r="1.5"/>
+                    <circle cx="18" cy="6" r="1.5"/>
+                </svg>
+                ZOMAL
+            </a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#gallery">Stars</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-bg"></div>
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <h1>Zodiac Signs</h1>
+            <p>A Collection of Stars</p>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-container">
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="fire">FIRE</button>
+            <button class="filter-btn" data-filter="earth">EARTH</button>
+            <button class="filter-btn" data-filter="air">AIR</button>
+            <button class="filter-btn" data-filter="water">WATER</button>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-container" id="gallery">
+        <div class="gallery-grid" id="galleryGrid">
+            <!-- Landscapes -->
+            <div class="gallery-item tall" data-category="fire">
+                <img src="images/WhatsApp Image 2026-01-30 at 5.30.53 AM.jpeg" alt="Mountain Snow">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Aries</h3>
+                    <p class="gallery-category">MARCH 21-APRIL 20</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="earth">
+                <img src="images/Whatsapp Image 2026-01-30 at 5.30.53 AM (1).jpeg" alt="Ornament Detail">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Taurus</h3>
+                    <p class="gallery-category">APRIL 21-MAY 20</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="air">
+                <img src="images/Whatsapp Image 2026-01-30 at 5.30.54 AM.jpeg" alt="Winter Warmth">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Gemini</h3>
+                    <p class="gallery-category">MAY 21-JUNE 21</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="water">
+                <img src="images/Whatsapp Image 2026-01-30 at 5.30.54 AM (1).jpeg" alt="Frozen Lake">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Cancer</h3>
+                    <p class="gallery-category">JUNE 22-JULY 22</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="fire">
+                <img src="/images/WhatsApp Image 2026-01-30 at 5.30.54 AM (2).jpeg" alt="Family Joy">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Leo</h3>
+                    <p class="gallery-category">JULY 23-AUGUST 23</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="earth">
+                <img src="images/Whatsapp Image 2026-01-30 at 5.30.55 AM.jpeg" alt="Holiday Lights">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Virgo</h3>
+                    <p class="gallery-category">AUGUST 24-SEPTEMBER 23</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="air">
+                <img src="images/Whatsapp Image 2026-01-30 at 5.30.55 AM (1).jpeg" alt="Festive Treats">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Libra</h3>
+                    <p class="gallery-category">SEPTEMBER 24-OCTOBER 23</p>
+                </div>
+            </div>
+
+            <div class="gallery-item tall" data-category="water">
+                <img src="images/Whatsapp Image 2026-01-30 at 5.30.55 AM (2).jpeg" alt="Winter Forest">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Scorpio</h3>
+                    <p class="gallery-category">OCTOBER 24-NOVEMBER 22</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="fire">
+                <img src="images/Whatsapp Image 2026-01-30 at 5.30.56 AM.jpeg" alt="Winter Together">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Sagittarius</h3>
+                    <p class="gallery-category">NOVEMBER 23-DECEMBER 21</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="earth">
+                <img src="images/Whatsapp Image 2026-01-30 at 5.30.56 AM (1).jpeg" alt="Gift Wrapping">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Capricorn</h3>
+                    <p class="gallery-category">DECEMBER 22-JANUARY 20</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="air">
+                <img src="images/Whatsapp Image 2026-01-30 at 5.30.56 AM (2).jpeg" alt="Snowy Path">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Aquarius</h3>
+                    <p class="gallery-category">JANUARY 21-FEBRUARY 19</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="water">
+                <img src="images/WhatsApp Image 2026-01-30 at 5.30.57 AM.jpeg" alt="Cozy Drinks">
+                <div class="gallery-overlay">
+                    <h3 class="gallery-title">Pisces</h3>
+                    <p class="gallery-category">FEBRUARY 20-MARCH 20</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="closeLightbox">×</button>
+        <button class="lightbox-nav lightbox-prev" id="prevImage">‹</button>
+        <button class="lightbox-nav lightbox-next" id="nextImage">›</button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImage">
+            <div class="lightbox-info">
+                <h3 id="lightboxTitle"></h3>
+                <p id="lightboxCategory"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <h2>About</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>Zodiac signs are 12 symbolic divisions of the sky used in astrology, each linked to specific dates, elements (Fire, Earth, Air, Water), and modalities (Cardinal, Fixed, Mutable) that define distinct personality traits, from Aries' passion to Pisces' compassion, representing core aspects of one's character based on the sun's position at birth..</p>
+            </div>
+            <div>
+                <div class="about-image">
+                    <img src="images/Signs.webp" alt="signs">
+                </div>
+                <div class="about-stats">
+                    <div class="stat-box">
+                        <div class="stat-number">10+</div>
+                        <div class="stat-label">YEARS OF KNOWLEDGE</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">STARS FOUND</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <h2>Learn More About Yourself</h2>
+        <p>Let's work together to put you in your destined path</p>
+        
+        <form class="contact-form">
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Date of Birth</label>
+                <textarea id="message" name="message" required></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Send Message</button>
+        </form>
+
+        <div class="contact-info">
+            <div class="contact-item">
+                <span>📧</span>
+                <a href="mailto:hello@winterportfolio.com">hello@winterportfolio.com</a>
+            </div>
+            <div class="contact-item">
+                <span>📱</span>
+                <a href="tel:+15551234566">+1 (555) 123-4566</a>
+            </div>
+            <div class="contact-item">
+                <span>📍</span>
+                <a href="https://www.google.com/maps/search/?api=1&query=Colorado+USA" target="_blank">Desky,Space</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Polar Portfolio • Designed by <a rel="nofollow" href="https://www.tooplate.com" target="_blank">Pro-wiz000</a></p>
+    </footer>
+<script src="tooplate-winter-scripts.js"></script>
+</body>
+</html>
